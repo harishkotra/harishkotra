@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [Context Engineering - Prompt Engineering &lpar;Telugu&rpar;](https://www.youtube.com/shorts/wYCYgvkH7d4)
+- [Paper2Agent: Turn Any Research Paper Into a Working AI Agent](https://www.youtube.com/shorts/AbetNDlkhGA)
+- [Dots vs Muse vs Grok Bots - the difference isn&#39;t the model](https://www.youtube.com/watch?v=QYGRWOOsIX4)
+- [Prompt Engineering అంటే ఏంటి? | 5 అంశాలు చాలు &lpar;Telugu&rpar;](https://www.youtube.com/shorts/LQ4bxsZpm-w)
 - [AI Memory Is Broken: Agents Remember Facts, Not How They Solved Things](https://www.youtube.com/shorts/4MQ1hIKYtaE)
-- [Sandbagging: Why AI Models Pretend to Be Dumber Than They Are](https://www.youtube.com/shorts/b06dNCJUwj0)
-- [Cloudflare Now Lets Websites Block AI Agents. Here&#39;s What Changes](https://www.youtube.com/shorts/Cqwee4JQA4g)
-- [I Built an AI That Remembers Your Entire Photo Gallery &lpar;100% Offline&rpar;](https://www.youtube.com/watch?v=3CxlTXBA5oM)
-- [AI Is Moving From Internet Data to the Laws of Physics | CERN x Mistral FLAIR](https://www.youtube.com/shorts/pfxU0iZ2Q18)
 <!-- YOUTUBE:END -->
 
 ## GitHub
