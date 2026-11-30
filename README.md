@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Building Cutback: From an Even G2 gesture to an editable Telegram record](https://dev.to/harishkotra/building-cutback-from-an-even-g2-gesture-to-an-editable-telegram-record-4bn0)
+- [Putting a robot on a budget you can actually revoke](https://dev.to/harishkotra/putting-a-robot-on-a-budget-you-can-actually-revoke-3173)
 - [Building Conformance-as-a-Service: Automated TAP Verification Testing](https://dev.to/harishkotra/building-conformance-as-a-service-automated-tap-verification-testing-14d4)
 - [Building a TAP Verify Gateway: Drop-in Signature Verification at the Edge](https://dev.to/harishkotra/building-a-tap-verify-gateway-drop-in-signature-verification-at-the-edge-5dg1)
 - [How Inbo organizes SMS without a backend](https://dev.to/harishkotra/how-inbo-organizes-sms-without-a-backend-4m1l)
-- [Building a TAP Marketplace Starter Kit](https://dev.to/harishkotra/building-a-tap-marketplace-starter-kit-12fh)
-- [Your agent has no tests. Here is how I gave mine a regression suite.](https://dev.to/harishkotra/your-agent-has-no-tests-here-is-how-i-gave-mine-a-regression-suite-1ch)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
