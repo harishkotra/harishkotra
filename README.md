@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [Loop Engineering: The Layer After Prompt and Context Engineering](https://www.youtube.com/shorts/eTM3p7EI08k)
 - [Prompt → Context → Harness: Why AI Needs More Than Intelligence &lpar;Telugu&rpar;](https://www.youtube.com/shorts/X-l_tPiYgmU)
 - [Context Engineering - Prompt Engineering &lpar;Telugu&rpar;](https://www.youtube.com/shorts/wYCYgvkH7d4)
 - [Paper2Agent: Turn Any Research Paper Into a Working AI Agent](https://www.youtube.com/shorts/AbetNDlkhGA)
 - [Dots vs Muse vs Grok Bots - the difference isn&#39;t the model](https://www.youtube.com/watch?v=QYGRWOOsIX4)
-- [Prompt Engineering అంటే ఏంటి? | 5 అంశాలు చాలు &lpar;Telugu&rpar;](https://www.youtube.com/shorts/LQ4bxsZpm-w)
 <!-- YOUTUBE:END -->
 
 ## GitHub
