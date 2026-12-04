@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [How to Start Learning AI: Choose Your Roadmap](https://www.youtube.com/shorts/ZfnMMckqvow)
 - [Knowledge Graph అంటే ఏంటి? AI Agents కి ఎందుకు కావాలి](https://www.youtube.com/shorts/60IS59H4PI8)
 - [Loop Engineering: The Layer After Prompt and Context Engineering](https://www.youtube.com/shorts/eTM3p7EI08k)
 - [Prompt → Context → Harness: Why AI Needs More Than Intelligence &lpar;Telugu&rpar;](https://www.youtube.com/shorts/X-l_tPiYgmU)
 - [Context Engineering - Prompt Engineering &lpar;Telugu&rpar;](https://www.youtube.com/shorts/wYCYgvkH7d4)
-- [Paper2Agent: Turn Any Research Paper Into a Working AI Agent](https://www.youtube.com/shorts/AbetNDlkhGA)
 <!-- YOUTUBE:END -->
 
 ## GitHub
