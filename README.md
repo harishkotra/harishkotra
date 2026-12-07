@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Generate coding tasks. Prove the grader can catch a believable mistake.](https://dev.to/harishkotra/generate-coding-tasks-prove-the-grader-can-catch-a-believable-mistake-3bmd)
 - [BIOScope](https://dev.to/harishkotra/bioscope-456e)
 - [Building an Agent Delegation Broker: scoped signing authority for TAP agents](https://dev.to/harishkotra/building-an-agent-delegation-broker-scoped-signing-authority-for-tap-agents-11bm)
 - [Building Enabler-in-a-Box: a card-step SDK, a JSON API, and a demo you can actually see](https://dev.to/harishkotra/building-enabler-in-a-box-a-card-step-sdk-a-json-api-and-a-demo-you-can-actually-see-l7b)
 - [SunLo: Offline Acoustic Screening on an Ordinary Android Phone](https://dev.to/harishkotra/sunlo-offline-acoustic-screening-on-an-ordinary-android-phone-4175)
-- [Building Cutback: From an Even G2 gesture to an editable Telegram record](https://dev.to/harishkotra/building-cutback-from-an-even-g2-gesture-to-an-editable-telegram-record-4bn0)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
