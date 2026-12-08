@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [KV Cache: LLM inference వేగంగా ఎలా జరుగుతుంది?](https://www.youtube.com/shorts/9wURwT-Vdgk)
 - [LLM అంటే ఏంటి? ChatGPT టెక్స్ట్ ఎలా తయారు చేస్తుంది?](https://www.youtube.com/shorts/N9S5FQSw_OE)
 - [OpenAI: AI Agent తన Safety Monitoring‌ను తొలగిస్తే?](https://www.youtube.com/shorts/9eE52lv99_k)
 - [AI Agents కోసం వెబ్‌సైట్లు ఎలా మారుతున్నాయి?](https://www.youtube.com/shorts/YKtodzMQF_o)
 - [AI vs ML vs Deep Learning vs Gen AI | Explained in Telugu](https://www.youtube.com/shorts/fJBrk7mSIgM)
-- [How to Start Learning AI: Choose Your Roadmap](https://www.youtube.com/shorts/ZfnMMckqvow)
 <!-- YOUTUBE:END -->
 
 ## GitHub
