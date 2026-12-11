@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Building PawnGPT: A Vintage Pawn Shop That Runs on SubQ Savant](https://dev.to/harishkotra/building-pawngpt-a-vintage-pawn-shop-that-runs-on-subq-savant-1hm3)
 - [Building DuckGPT: a local-first rubber duck for coding-agent history](https://dev.to/harishkotra/building-duckgpt-a-local-first-rubber-duck-for-coding-agent-history-268k)
 - [I turned a dead Meta Portal into a virtual office for every AI agent on my machines](https://dev.to/harishkotra/i-turned-a-dead-meta-portal-into-a-virtual-office-for-every-ai-agent-on-my-machines-4i4)
 - [Giving my AI agent a face: building a real-time desk companion on a dead smart display](https://dev.to/harishkotra/giving-my-ai-agent-a-face-building-a-real-time-desk-companion-on-a-dead-smart-display-48fc)
 - [Generate coding tasks. Prove the grader can catch a believable mistake.](https://dev.to/harishkotra/generate-coding-tasks-prove-the-grader-can-catch-a-believable-mistake-3bmd)
-- [BIOScope](https://dev.to/harishkotra/bioscope-456e)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
