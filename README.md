@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [How does AI build a game from a prompt?](https://www.youtube.com/shorts/PvqeY81e8qo)
 - [what is a model in AI?](https://www.youtube.com/shorts/M9u-8_MYicY)
 - [what is an AI API? &lpar;Telugu&rpar;](https://www.youtube.com/shorts/OK2kVPiwoAQ)
 - [https://www.dailybuild.xyz/project/338-hermes-bridge-virtual-space](https://www.youtube.com/shorts/V3vbd1qSWSI)
 - [Hermes Bridge | An Agent Office Inspired Virtual Space on Meta Portal](https://www.youtube.com/watch?v=mFZx-GTu2WU)
-- [KV Cache: LLM inference వేగంగా ఎలా జరుగుతుంది?](https://www.youtube.com/shorts/9wURwT-Vdgk)
 <!-- YOUTUBE:END -->
 
 ## GitHub
