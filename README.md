@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Building ChaosBox: Turning a Hardware TRNG into a Museum-Grade Touchscreen Installation](https://dev.to/harishkotra/building-chaosbox-turning-a-hardware-trng-into-a-museum-grade-touchscreen-installation-1n7i)
 - [A customs clause can be relevant and still be wrong for the shipment date](https://dev.to/harishkotra/a-customs-clause-can-be-relevant-and-still-be-wrong-for-the-shipment-date-501h)
 - [I turned an abandoned Meta Portal into a Tamagotchi that eats my code](https://dev.to/harishkotra/i-turned-an-abandoned-meta-portal-into-a-tamagotchi-that-eats-my-code-3iep)
 - [Building GraphWelcome: a local-first Neo4j guide with a graph you can inspect](https://dev.to/harishkotra/building-graphwelcome-a-local-first-neo4j-guide-with-a-graph-you-can-inspect-37h)
 - [Building Unrug: a protected exit window for Cardano fundraising](https://dev.to/harishkotra/building-unrug-a-protected-exit-window-for-cardano-fundraising-2ihg)
-- [Building PawnGPT: A Vintage Pawn Shop That Runs on SubQ Savant](https://dev.to/harishkotra/building-pawngpt-a-vintage-pawn-shop-that-runs-on-subq-savant-1hm3)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
