@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [Why does AI sometimes fail on simple questions?](https://www.youtube.com/shorts/K5MVr-TZBhc)
 - [How does AI build apps from Voice Prompts? | Learn in Telugu](https://www.youtube.com/shorts/aeKfAhS314Q)
 - [Same question but different answers in AI, why?](https://www.youtube.com/shorts/VIjEYtZYynQ)
 - [How does AI build a game from a prompt?](https://www.youtube.com/shorts/PvqeY81e8qo)
 - [what is a model in AI?](https://www.youtube.com/shorts/M9u-8_MYicY)
-- [what is an AI API? &lpar;Telugu&rpar;](https://www.youtube.com/shorts/OK2kVPiwoAQ)
 <!-- YOUTUBE:END -->
 
 ## GitHub
