@@ -113,11 +113,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- [What is Prefix Caching in AI? &lpar;learn in Telugu&rpar;](https://www.youtube.com/shorts/3MCViHrvW6w)
 - [What is Synthetic Data in AI?](https://www.youtube.com/shorts/4O3LZlbaqM4)
 - [Why does AI sometimes fail on simple questions?](https://www.youtube.com/shorts/K5MVr-TZBhc)
 - [How does AI build apps from Voice Prompts? | Learn in Telugu](https://www.youtube.com/shorts/aeKfAhS314Q)
 - [Same question but different answers in AI, why?](https://www.youtube.com/shorts/VIjEYtZYynQ)
-- [How does AI build a game from a prompt?](https://www.youtube.com/shorts/PvqeY81e8qo)
 <!-- YOUTUBE:END -->
 
 ## GitHub
