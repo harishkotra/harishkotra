@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Building CATACODE: a System One race through the 1857 Paris Catacombs](https://dev.to/harishkotra/building-catacode-a-system-one-race-through-the-1857-paris-catacombs-1fng)
 - [Silent Salvage: building a strategy game with encrypted onchain orders](https://dev.to/harishkotra/silent-salvage-building-a-strategy-game-with-encrypted-onchain-orders-1p3l)
 - [Promise Drift: catching stale customer commitments between Jira and Confluence](https://dev.to/harishkotra/promise-drift-catching-stale-customer-commitments-between-jira-and-confluence-4cbn)
 - [Building Agent Recap: a Spotify Wrapped for AI coding agents](https://dev.to/harishkotra/building-agent-recap-a-spotify-wrapped-for-ai-coding-agents-2991)
 - [Building Blackout Board: I revived teletext as an offline-first, signed bulletin station](https://dev.to/harishkotra/building-blackout-board-i-revived-teletext-as-an-offline-first-signed-bulletin-station-3hpj)
-- [How NOQA turns `# noqa` comments into a 1.6M-token investigation of a linter](https://dev.to/harishkotra/how-noqa-turns-noqa-comments-into-a-16m-token-investigation-of-a-linter-k9i)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
