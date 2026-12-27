@@ -103,11 +103,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I built a 3D scene you can argue with](https://dev.to/harishkotra/i-built-a-3d-scene-you-can-argue-with-o6o)
 - [Talk to Your Browser, Keep the Receipts: Building CursorCast](https://dev.to/harishkotra/talk-to-your-browser-keep-the-receipts-building-cursorcast-2162)
 - [SketchAlive: A Whiteboard That Obeys Your Voice](https://dev.to/harishkotra/sketchalive-a-whiteboard-that-obeys-your-voice-5fhm)
 - [Building CATACODE: a System One race through the 1857 Paris Catacombs](https://dev.to/harishkotra/building-catacode-a-system-one-race-through-the-1857-paris-catacombs-1fng)
 - [Silent Salvage: building a strategy game with encrypted onchain orders](https://dev.to/harishkotra/silent-salvage-building-a-strategy-game-with-encrypted-onchain-orders-1p3l)
-- [Promise Drift: catching stale customer commitments between Jira and Confluence](https://dev.to/harishkotra/promise-drift-catching-stale-customer-commitments-between-jira-and-confluence-4cbn)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
