@@ -2,7 +2,7 @@
 
 **Developer relations leader. I help companies run hackathons and build developer communities, and I build AI tools in public every day.**
 
-Based in Hyderabad, India. Currently DevX Lead at **xo.builders**, consulting on developer experience and agent tooling.
+Based in Hyderabad, India. Currently DevX Lead at a developer-tooling company, consulting on developer experience and agent infrastructure.
 
 **200+ hackathons** organized or co-organized · **95K+ developers** reached · **one public AI build every day** since Jan 1, 2026
 
@@ -20,7 +20,7 @@ Based in Hyderabad, India. Currently DevX Lead at **xo.builders**, consulting on
 
 ## What I'm doing now
 
-- Leading developer experience at **xo.builders** and building AI tools in public
+- Leading developer experience for an agent-tooling team and building AI tools in public
 - Shipping one AI build every day at **[dailybuild.xyz](https://dailybuild.xyz)**, each with a repo, a write-up and a live demo
 - Writing deep dives on agent infrastructure on **[dev.to](https://dev.to/harishkotra)**: capability sandboxes, LLM judges, time-travel debuggers, memory consolidation
 - Open to **hackathons, conference sessions, custom developer videos** and consulting in devrel and AI agents
@@ -29,8 +29,8 @@ Based in Hyderabad, India. Currently DevX Lead at **xo.builders**, consulting on
 
 ## Where I've worked
 
-**xo.builders** · DevX Lead
-Lead developer experience and build AI tools in public.
+**DevX Lead** · developer tooling and agent infrastructure
+Lead developer experience for a devtooling team and build AI tools in public.
 
 **Gaia** · Developer Relations Lead
 Built 40+ AI agent demos ([dev.to/gaiaai](https://dev.to/gaiaai)) and taught developers how to use them in hands-on workshops. Shipped open-source repos including the **[Gaia Cookbook](https://github.com/gaianet-ai/gaia-cookbook)**.
@@ -46,7 +46,7 @@ Led platform engineering across SaaS, analytics and APIs.
 
 ### Consulting
 
-Forge Alumnus, Student Alumni, Quirq and EVM Systems. The work spans developer experience and agent tooling.
+Forge Alumnus, Student Alumni and EVM Systems. The work spans developer experience and agent tooling.
 
 ---
 
