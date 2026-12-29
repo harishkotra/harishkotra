@@ -122,7 +122,7 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
-- [Google Antigravity Can Edit Your Videos! Here's How (Full Tutorial)](https://www.youtube.com/watch?v=RRhkk9tvtHM)
+- [Turn Google Antigravity Into a FREE AI Video Editor (Full Tutorial)](https://www.youtube.com/watch?v=RRhkk9tvtHM)
 - [Hermes Bridge | An Agent Office Inspired Virtual Space on Meta Portal](https://www.youtube.com/watch?v=mFZx-GTu2WU)
 - [Dots vs Muse vs Grok Bots - the difference isn't the model](https://www.youtube.com/watch?v=QYGRWOOsIX4)
 - [I Built an AI That Remembers Your Entire Photo Gallery (100% Offline)](https://www.youtube.com/watch?v=3CxlTXBA5oM)
