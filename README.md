@@ -1,17 +1,18 @@
 # 👋 Hi, I'm Harish Kotra
 
-**Developer Relations & Developer Experience leader. I build developer ecosystems around AI agents, and I ship one in public every day.**
+**Developer relations leader. I help companies run hackathons and build developer communities, and I build AI tools in public every day.**
 
-Currently consulting with **EVM Systems** and **quirq.ai** on developer experience and agent tooling. Previously Developer Platform Lead at **GaiaNet**, and Platforms & Community at **AngelHack** and **Tribe**.
+Based in Hyderabad, India. Currently DevX Lead at **xo.builders**, consulting on developer experience and agent tooling.
 
-**275+ public AI builds** since Jan 1, 2026 | **95,000+ developers** reached | **[agent-office](https://github.com/harishkotra/agent-office) at 327★**
+**200+ hackathons** organized or co-organized · **95K+ developers** reached · **one public AI build every day** since Jan 1, 2026
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/harishkotra)
-[![Portfolio](https://img.shields.io/badge/Portfolio-harishkotra.me-0A66C2?style=for-the-badge&logo=google-chrome)](https://harishkotra.me)
-[![Daily Builds](https://img.shields.io/badge/dailybuild.xyz-275_builds-22C55E?style=for-the-badge&logo=rocket)](https://dailybuild.xyz)
-[![YouTube](https://img.shields.io/badge/YouTube-@HarishKotra-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/c/HarishKotra)
+[![Website](https://img.shields.io/badge/harishkotra.me-Portfolio-0A66C2?style=for-the-badge&logo=google-chrome)](https://harishkotra.me)
+[![Daily Build](https://img.shields.io/badge/dailybuild.xyz-1_build_every_day-22C55E?style=for-the-badge&logo=rocket)](https://dailybuild.xyz)
+[![YouTube](https://img.shields.io/badge/YouTube-@HarishKotra-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@HarishKotra)
+[![agent-office stars](https://img.shields.io/github/stars/harishkotra/agent-office?style=for-the-badge&logo=github&label=agent-office&color=181717)](https://github.com/harishkotra/agent-office)
 
 </div>
 
@@ -19,58 +20,62 @@ Currently consulting with **EVM Systems** and **quirq.ai** on developer experien
 
 ## What I'm doing now
 
-- Consulting with **EVM Systems** and **quirq.ai** on DevEx and agent tooling
-- Shipping a public AI build every day at **[dailybuild.xyz](https://dailybuild.xyz)**, 275 so far, each with a repo, a write-up and a demo
+- Leading developer experience at **xo.builders** and building AI tools in public
+- Shipping one AI build every day at **[dailybuild.xyz](https://dailybuild.xyz)**, each with a repo, a write-up and a live demo
 - Writing deep dives on agent infrastructure on **[dev.to](https://dev.to/harishkotra)**: capability sandboxes, LLM judges, time-travel debuggers, memory consolidation
-- Open to **consulting, advisory and speaking** engagements in AI agents and developer experience
+- Open to **hackathons, conference sessions, custom developer videos** and consulting in devrel and AI agents
+
+---
+
+## Where I've worked
+
+**xo.builders** · DevX Lead
+Lead developer experience and build AI tools in public.
+
+**Gaia** · Developer Relations Lead
+Built 40+ AI agent demos ([dev.to/gaiaai](https://dev.to/gaiaai)) and taught developers how to use them in hands-on workshops. Shipped open-source repos including the **[Gaia Cookbook](https://github.com/gaianet-ai/gaia-cookbook)**.
+
+**AngelHack** · Regional Manager, then Community Lead Architect
+Ran hackathons across South Asia and built a program supporting 400+ ambassadors a year, across India, Sri Lanka, Nepal and the Maldives. 10+ hackathons a year plus innovation programs for AWS, Shopify and IBM.
+
+**iBot** · Product Manager, Cloud & Apps
+Built connected-device dashboards for Nestlé, HUL and Elkay.
+
+**Deep Red Ink** · Head of Technology
+Led platform engineering across SaaS, analytics and APIs.
+
+### Consulting
+
+Forge Alumnus, Student Alumni, Quirq and EVM Systems. The work spans developer experience and agent tooling.
 
 ---
 
 ## Featured work
 
-### [agent-office](https://github.com/harishkotra/agent-office) | TypeScript | 327★ | 104 forks
+### [agent-office](https://github.com/harishkotra/agent-office) · TypeScript · ![stars](https://img.shields.io/github/stars/harishkotra/agent-office?style=flat&label=%E2%98%85&color=yellow)
 Watch AI agents walk to desks, think, collaborate, hire interns, assign each other tasks, run code and search the web, all rendered in real time as pixel art with persistent state.
 *A working reference for multi-agent orchestration you can watch rather than a diagram.*
 
-### [dailybuild.xyz](https://dailybuild.xyz) | 275+ builds since Jan 1, 2026
-One shipped AI project every day, in public. Everything from an LLM council and a six-model Rubik's Cube decision arena to an offline medical scribe and a carbon-credit agent market.
+### [dailybuild.xyz](https://dailybuild.xyz) · one build every day
+Everything from an LLM council and a six-model Rubik's Cube decision arena to an offline medical scribe and a carbon-credit agent market. Every build ships with code, a write-up and something you can open in a browser.
 
-### [clonewriter](https://github.com/harishkotra/clonewriter) | TypeScript | 11★
+### [clonewriter](https://github.com/harishkotra/clonewriter) · TypeScript
 A 100% private AI agent that writes in your personal style, running entirely on local LLMs via Ollama. Nothing leaves the machine.
 
----
-
-## Highlights
-
-### AI agents & developer relations at GaiaNet
-- Built **40+** integration demos for autonomous AI agents ([dev.to/gaiaai](https://dev.to/gaiaai))
-- Shipped open-source repos including **[Gaia Cookbook](https://github.com/gaianet-ai/gaia-cookbook)**
-- Ran workshops, talks and community events:
-  - [OpenSearchCon 2025 India](https://youtu.be/lxi1ghVFTwo)
-  - [Agentic Ethereum Hackathon](https://youtu.be/J6ftu52nwSs) by ETHGlobal
-  - [MotherAI](https://youtu.be/d5GuBwtiZ0E)
-  - [ETHGlobal Singapore 2024](https://youtu.be/OOyFR-2_urY)
-  - OpenSource India 2024 and 2025
-
-### Developer ecosystems at AngelHack & Tribe
-- Managed multi-country developer ecosystems across India, Sri Lanka, Nepal and Maldives (**95K+ developers**)
-- Built an ambassador program with **400+ ambassadors** a year
-- Ran **10+ hackathons a year** plus innovation programs for AWS, Shopify and IBM
-
-### Product & platform engineering
-- Product Manager at iBot (Nestlé, HUL, Elkay IoT dashboards)
-- Head of Technology at Deep Red Ink (SaaS, analytics, APIs)
+### More projects
+- **[hover](https://github.com/harishkotra/hover)**: a local-first Mac assistant that meets you at your cursor and works with the text you select
+- **[skyswarm](https://github.com/harishkotra/skyswarm)**: 3D agent simulations
+- **[agentbazaar](https://github.com/harishkotra/agentbazaar)**: a marketplace for autonomous agents
+- **[poapedu](https://peerlist.io/harishh/project/poapedu)**: verifiable builder profiles
 
 ---
 
 ## Speaking
 
-- MCP Dev Summit Mumbai [2026](https://www.youtube.com/watch?v=eSiP2efQmS4)
-- Open Source India [2024](https://www.opensourceindia.in/osi-speakers-2024/harish-kotra/) | [2025](https://www.opensourceindia.in/osi-speakers-2025/harish-kotra-2/)
-- [OpenSearch India 2025](https://youtu.be/lxi1ghVFTwo)
-- [ETHGlobal](https://youtu.be/J6ftu52nwSs) / [ETHDenver 2025](https://youtu.be/nsLSBjtEbj0)
-- [Devcon Bangkok 2024](https://youtu.be/j2flKQr6UI8)
-- [Google Cloud Community Days 2025](https://www.linkedin.com/posts/harishkotra_gccdhyderabad-gemma-activity-7340053572149026816-rHpJ)
+- **MCP Dev Summit, Mumbai**: [Patterns and anti-patterns building AI agents](https://www.youtube.com/watch?v=eSiP2efQmS4)
+- **OpenSearchCon India**: [OpenSearch with Gaia](https://youtu.be/lxi1ghVFTwo)
+- **ETHGlobal, Agentic Ethereum**: [Build and deploy AI agents using Gaia and Collab.Land](https://youtu.be/J6ftu52nwSs)
+- Other appearances: [Open Source India 2024](https://www.opensourceindia.in/osi-speakers-2024/harish-kotra/) and [2025](https://www.opensourceindia.in/osi-speakers-2025/harish-kotra-2/), [AVS Day Bangkok](https://youtu.be/j2flKQr6UI8), [Google Cloud Community Days](https://www.linkedin.com/posts/harishkotra_gccdhyderabad-gemma-activity-7340053572149026816-rHpJ), [ETHDenver 2025](https://youtu.be/nsLSBjtEbj0)
 - Hacker houses, meetups and workshops across APAC
 
 ---
@@ -78,10 +83,10 @@ A 100% private AI agent that writes in your personal style, running entirely on 
 ## What I work with
 
 **Core**
-- AI agents & LLM integrations
-- Developer experience (DX) & tooling
-- Product strategy & platform engineering
-- Community architecture & ecosystem growth
+- AI agents and LLM integrations
+- Developer experience and tooling
+- Hackathons, devrel programs and community architecture
+- Product strategy and platform engineering
 
 **Stack**
 
@@ -100,6 +105,10 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 
 ---
 
+<!-- The two sections below are refreshed daily by
+     .github/workflows/blog-and-youtube.yml (scripts/update_readme.py).
+     Keep the START/END markers intact. -->
+
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
@@ -113,16 +122,18 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
-- [What is Prefix Caching in AI? &lpar;learn in Telugu&rpar;](https://www.youtube.com/shorts/3MCViHrvW6w)
-- [What is Synthetic Data in AI?](https://www.youtube.com/shorts/4O3LZlbaqM4)
-- [Why does AI sometimes fail on simple questions?](https://www.youtube.com/shorts/K5MVr-TZBhc)
-- [How does AI build apps from Voice Prompts? | Learn in Telugu](https://www.youtube.com/shorts/aeKfAhS314Q)
-- [Same question but different answers in AI, why?](https://www.youtube.com/shorts/VIjEYtZYynQ)
+- [Google Antigravity Can Edit Your Videos! Here's How (Full Tutorial)](https://www.youtube.com/watch?v=RRhkk9tvtHM)
+- [Hermes Bridge | An Agent Office Inspired Virtual Space on Meta Portal](https://www.youtube.com/watch?v=mFZx-GTu2WU)
+- [Dots vs Muse vs Grok Bots - the difference isn't the model](https://www.youtube.com/watch?v=QYGRWOOsIX4)
+- [I Built an AI That Remembers Your Entire Photo Gallery (100% Offline)](https://www.youtube.com/watch?v=3CxlTXBA5oM)
+- [OpenCode Breach: మీ API Keys ఎలా లీక్ అయ్యాయి? | AI Security Warning](https://www.youtube.com/watch?v=jh_18IndAGg)
 <!-- YOUTUBE:END -->
 
 ## GitHub
 
-![Harish's GitHub stats](https://github-readme-stats.vercel.app/api?username=harishkotra&show_icons=true&theme=dark&hide_border=true#gh-dark-mode-only)
+![Public repos](https://img.shields.io/github/repos/harishkotra?style=flat&logo=github&label=public%20repos&color=181717)
+![Followers](https://img.shields.io/github/followers/harishkotra?style=flat&logo=github&label=followers&color=181717)
+![agent-office stars](https://img.shields.io/github/stars/harishkotra/agent-office?style=flat&logo=github&label=agent-office%20stars&color=181717)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=harishkotra&theme=dark&hide_border=true#gh-dark-mode-only)
 
@@ -130,6 +141,16 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 
 ## Connect
 
-[![Email](https://img.shields.io/badge/📧_Email-kotra@holikau.org-red?style=for-the-badge)](mailto:kotra@holikau.org)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-blue?style=for-the-badge)](https://linkedin.com/in/harishkotra)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-brightgreen?style=for-the-badge)](https://harishkotra.me)
+Planning a hackathon, a conference session, or a custom developer video? Tell me about your audience.
+
+[![Email](https://img.shields.io/badge/Email-kotra@holikau.org-red?style=for-the-badge)](mailto:kotra@holikau.org)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/harishkotra)
+[![Website](https://img.shields.io/badge/harishkotra.me-Visit-brightgreen?style=for-the-badge&logo=google-chrome)](https://harishkotra.me)
+[![X](https://img.shields.io/badge/X-@HarishKotra-000000?style=for-the-badge&logo=x)](https://x.com/HarishKotra)
+[![Peerlist](https://img.shields.io/badge/Peerlist-harishh-00AA45?style=for-the-badge)](https://peerlist.io/harishh)
+[![Topmate](https://img.shields.io/badge/Topmate-Book_1:1-8B5CF6?style=for-the-badge)](https://topmate.io/harishkotra)
+[![Instagram](https://img.shields.io/badge/Instagram-@__thenocodeguy-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/_thenocodeguy)
+[![Product Hunt](https://img.shields.io/badge/Product_Hunt-@harishkotra-DA552F?style=for-the-badge&logo=producthunt)](https://producthunt.com/@harishkotra)
+[![Tell me about your event](https://img.shields.io/badge/Event_or_video_brief-Tell_me_about_your_audience-0EA5E9?style=for-the-badge&logo=googleforms)](https://tally.so/r/gbad5O)
+
+Built By Harish Kotra · [harishkotra.me](https://harishkotra.me) · Checkout my other builds at [dailybuild.xyz](https://dailybuild.xyz)
