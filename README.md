@@ -112,11 +112,11 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [There Is No Chat Window. The App Builds Itself Around the Task.](https://dev.to/harishkotra/there-is-no-chat-window-the-app-builds-itself-around-the-task-29m1)
+- [My pentest agent found four bugs and refused to claim a fifth](https://dev.to/harishkotra/my-pentest-agent-found-four-bugs-and-refused-to-claim-a-fifth-25d9)
 - [Dreamstate: an agent memory you can watch sleep](https://dev.to/harishkotra/dreamstate-an-agent-memory-you-can-watch-sleep-4jg2)
 - [Four agents, one repo, and I can finally see where they fight](https://dev.to/harishkotra/four-agents-one-repo-and-i-can-finally-see-where-they-fight-2k9f)
 - [I built a 3D scene you can argue with](https://dev.to/harishkotra/i-built-a-3d-scene-you-can-argue-with-o6o)
-- [Talk to Your Browser, Keep the Receipts: Building CursorCast](https://dev.to/harishkotra/talk-to-your-browser-keep-the-receipts-building-cursorcast-2162)
-- [SketchAlive: A Whiteboard That Obeys Your Voice](https://dev.to/harishkotra/sketchalive-a-whiteboard-that-obeys-your-voice-5fhm)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
