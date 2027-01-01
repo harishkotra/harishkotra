@@ -112,17 +112,17 @@ Agent frameworks (Burr, Agno, Strands) · local LLMs (Ollama, LM Studio) · MCP 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I shipped 361 AI builds in 2026. Here is every number, including the days I missed.](https://dev.to/harishkotra/i-shipped-361-ai-builds-in-2026-here-is-every-number-including-the-days-i-missed-2io9)
+- [Building Folder Film Festival: a native Mac photo app in Blood](https://dev.to/harishkotra/building-folder-film-festival-a-native-mac-photo-app-in-blood-5915)
+- [Building Ledger: A Local, Auditable AI Spreadsheet Editor with Mastra & HyperFormula](https://dev.to/harishkotra/building-ledger-a-local-auditable-ai-spreadsheet-editor-with-mastra-hyperformula-1o0j)
+- [Building Radar: A Local PDF Contract Reviewer with Deterministic Grounding](https://dev.to/harishkotra/building-radar-a-local-pdf-contract-reviewer-with-deterministic-grounding-39b0)
 - [There Is No Chat Window. The App Builds Itself Around the Task.](https://dev.to/harishkotra/there-is-no-chat-window-the-app-builds-itself-around-the-task-29m1)
-- [My pentest agent found four bugs and refused to claim a fifth](https://dev.to/harishkotra/my-pentest-agent-found-four-bugs-and-refused-to-claim-a-fifth-25d9)
-- [Dreamstate: an agent memory you can watch sleep](https://dev.to/harishkotra/dreamstate-an-agent-memory-you-can-watch-sleep-4jg2)
-- [Four agents, one repo, and I can finally see where they fight](https://dev.to/harishkotra/four-agents-one-repo-and-i-can-finally-see-where-they-fight-2k9f)
-- [I built a 3D scene you can argue with](https://dev.to/harishkotra/i-built-a-3d-scene-you-can-argue-with-o6o)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest videos
 
 <!-- YOUTUBE:START -->
-- [Google Antigravity Can Edit Your Videos! Here's How (Full Tutorial)](https://www.youtube.com/watch?v=RRhkk9tvtHM)
+- [I Built an AI Video Editor From Scratch With Google Antigravity (Full Tutorial)](https://www.youtube.com/watch?v=RRhkk9tvtHM)
 - [Hermes Bridge | An Agent Office Inspired Virtual Space on Meta Portal](https://www.youtube.com/watch?v=mFZx-GTu2WU)
 - [Dots vs Muse vs Grok Bots - the difference isn't the model](https://www.youtube.com/watch?v=QYGRWOOsIX4)
 - [I Built an AI That Remembers Your Entire Photo Gallery (100% Offline)](https://www.youtube.com/watch?v=3CxlTXBA5oM)
